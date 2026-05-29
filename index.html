@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mithun Raj Palani | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Mithun<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content reveal-left">
+                    <div class="hero-availability">Available for Opportunities</div>
+                    <h1 class="hero-title">Hi, I'm <span>Mithun Raj Palani</span></h1>
+                    <p class="hero-subtitle">Data Science Student | Developer | UI/UX Enthusiast. Crafting intuitive
+                        digital experiences that bridge data and design.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects <i data-lucide="arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image-container reveal-right">
+                    <img id="portrait-img" src="assets/portrait.png" alt="Mithun Raj Palani">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="about-content reveal-up" style="text-align: center; max-width: 800px; margin: 0 auto;">
+                    <h2 class="section-title">About Me</h2>
+                    <p style="font-size: 1.25rem; line-height: 1.8; margin-bottom: 2rem;">I am an Integrated M.Tech Data
+                        Science student at VIT (graduating 2027) with a deep interest in web development, iOS app
+                        development, machine learning, and data visualization. </p>
+                    <p style="font-size: 1.25rem; line-height: 1.8;">My goal is to bridge the gap between complex
+                        data-driven solutions and intuitive user experiences. I believe that professional software
+                        should not only be powerful but also easy to use and aesthetically pleasing.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding" style="background-color: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <p class="section-summary">A comprehensive showcase of my technical proficiency and the tools I use to
+                    build seamless digital solutions.</p>
+
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon"><i data-lucide="code-2"></i></div>
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Dart (Flutter)</span>
+                            <span class="tag">C++</span>
+                        </div>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="skill-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="skill-icon"><i data-lucide="layout"></i></div>
+                        <h3>Web Development</h3>
+                        <div class="skill-tags">
+                            <span class="tag">HTML5/CSS3</span>
+                            <span class="tag">React.js</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Vite</span>
+                        </div>
+                    </div>
+
+                    <!-- Mobile App Dev -->
+                    <div class="skill-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="skill-icon"><i data-lucide="smartphone"></i></div>
+                        <h3>Mobile Development</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Xcode</span>
+                            <span class="tag">iOS Deployment</span>
+                        </div>
+                    </div>
+
+                    <!-- Data Science & AI -->
+                    <div class="skill-card reveal-up" style="transition-delay: 0.3s;">
+                        <div class="skill-icon"><i data-lucide="database"></i></div>
+                        <h3>Data Science & AI</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Tableau</span>
+                            <span class="tag">Visualization</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Platforms -->
+                    <div class="skill-card reveal-up" style="transition-delay: 0.4s;">
+                        <div class="skill-icon"><i data-lucide="command"></i></div>
+                        <h3>Tools & Platforms</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Git & GitHub</span>
+                            <span class="tag">Vercel</span>
+                            <span class="tag">VS Code</span>
+                            <span class="tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-sticky-section">
+            <div class="container sticky-projects-container">
+                <div class="projects-text-scroll">
+                    <!-- Project 1 Text -->
+                    <div class="project-scroll-item" data-project="1">
+                        <span class="project-tag">Web Dev</span>
+                        <h3>Iceberg Catering Website</h3>
+                        <p>A professional, responsive catering showcase focused on clean UI and seamless reservation
+                            flow. Built with modern web standards for a premium customer experience.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mithunrajpalani/iceberg-website.git" class="project-link">GitHub
+                                <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Project 2 Text -->
+                    <div class="project-scroll-item" data-project="2">
+                        <span class="project-tag">iOS</span>
+                        <h3>Expenso - Expense Tracker</h3>
+                        <p>An intuitive iOS application for personal finance management. Features clean data
+                            visualization and quick-add capabilities for effortless expense tracking.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mithunrajpalani/expense-tracker.git" class="project-link">GitHub
+                                <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Project 3 Text -->
+                    <div class="project-scroll-item" data-project="3">
+                        <span class="project-tag">iOS Game</span>
+                        <h3>Diceo - Interactive Game</h3>
+                        <p>A fast-paced, engaging mobile game for iOS. Focused on smooth animations, responsive touch
+                            controls, and an addictive gameplay loop.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mithunrajpalani/diceo.git" class="project-link">GitHub <i
+                                    data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Project 4 Text -->
+                    <div class="project-scroll-item" data-project="4">
+                        <span class="project-tag">Web Dev</span>
+                        <h3>Billing Management System</h3>
+                        <p>A comprehensive web portal for automated invoicing and client management. Streamlines
+                            financial workflows with dedicated dashboard reporting.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mithunrajpalani/billing_website.git" class="project-link">GitHub
+                                <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Project 5 Text -->
+                    <div class="project-scroll-item" data-project="5">
+                        <span class="project-tag">Extension</span>
+                        <h3>Smart Tab Grouper</h3>
+                        <p>An intelligent Chrome extension that organizes your browser workspace. Automatically groups
+                            tabs by category to boost productivity and reduce clutter.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mithunrajpalani/smart-tab-grouper.git"
+                                class="project-link">GitHub <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projects-media-sticky">
+                    <div class="media-window">
+                        <!-- Project 1 Media -->
+                        <div class="media-item active" data-project="1">
+                            <img src="images/website.png" alt="Iceberg Website">
+                        </div>
+                        <!-- Project 2 Media -->
+                        <div class="media-item" data-project="2">
+                            <img src="images/expenso.jpg" alt="Expense Tracker">
+                        </div>
+                        <!-- Project 3 Media -->
+                        <div class="media-item" data-project="3">
+                            <img src="images/diceo.jpg" alt="Mobile Game">
+                        </div>
+                        <!-- Project 4 Media -->
+                        <div class="media-item" data-project="4">
+                            <img src="images/billing.png" alt="Billing System">
+                        </div>
+                        <!-- Project 5 Media -->
+                        <div class="media-item" data-project="5">
+                            <img src="images/Extension.png" alt="Smart Tab Grouper">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container reveal">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 class="section-title" style="margin-bottom: 2rem;">Ready for the <br>future of work?</h2>
+                        <p style="font-size: 1.2rem; margin-bottom: 3rem; opacity: 0.9;">Drop me a message to discuss
+                            projects or opportunities.</p>
+                        <div class="social-links" style="justify-content: flex-start; flex-wrap: wrap;">
+                            <a href="https://github.com/mithunrajpalani" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" title="GitHub"><i data-lucide="github"></i></a>
+                            <a href="https://www.linkedin.com/in/mithun-raj-p-49304b275/" target="_blank"
+                                rel="noopener noreferrer" class="social-icon" title="LinkedIn"><i
+                                    data-lucide="linkedin"></i></a>
+                            <a href="mailto:mithunrajpalani@gmail.com" class="social-icon" title="Email"><i
+                                    data-lucide="mail"></i></a>
+                            <a href="assets/resume.pdf" target="_blank" class="social-icon" title="Resume"><i
+                                    data-lucide="file-text"></i></a>
+                            <a href="tel:9346091932" class="social-icon" title="Mobile"><i data-lucide="phone"></i></a>
+                        </div>
+                    </div>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="How can I help?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send
+                            Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p style="font-weight: 700; color: rgba(255,255,255,0.6);">© 2026 Mithun Raj Palani. Portfolio designed for
+                clarity and impact.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div id="scroll-top">
+        <i data-lucide="arrow-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
